@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.lab.chem</groupId>
+        <artifactId>lab-chemical-management</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>lab-application</artifactId>
+    <name>Lab Application</name>
+    <description>应用启动模块，整合所有业务模块</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-material</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-inventory</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-requisition</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-waste</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-compliance</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-procurement</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lab.chem</groupId>
+            <artifactId>lab-safety</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <excludes>
+                        <exclude>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

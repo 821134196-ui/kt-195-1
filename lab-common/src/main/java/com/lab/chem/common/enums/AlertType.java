@@ -1,0 +1,14 @@
+package com.lab.chem.common.enums;
+
+public enum AlertType {
+
+    LOW_STOCK,
+    EXPIRING_SOON,
+    EXPIRED_LOCKED,
+    OVERSTOCK,
+    INCOMPATIBLE_STORAGE,
+    TEMP_OUT_OF_RANGE,
+    HUMIDITY_OUT_OF_RANGE,
+    REQUISITION_OVER_LIMIT,
+    REQUISITION_OVER_FREQUENCY
+}
